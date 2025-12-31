@@ -1,0 +1,23 @@
+nav {
+  background-color: #457efa;
+  overflow: hidden;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+  padding: 0 20px;
+}
+nav h1 {
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+nav button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+}
